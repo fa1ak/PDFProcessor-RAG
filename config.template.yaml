@@ -1,0 +1,10 @@
+# Configuration template for PdfMini
+# Copy this file to config.yaml and fill in your actual API keys
+
+openai:
+  api_key: "your-openai-api-key-here"
+
+# Add other configuration options as needed
+# chroma:
+#   persist_directory: "./chroma_db"
+#   embedding_model: "all-MiniLM-L6-v2"
